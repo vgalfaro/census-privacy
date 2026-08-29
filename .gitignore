@@ -2,3 +2,5 @@ cartography
 env_censo
 resources
 risk
+databases
+scr/__pycache__/
