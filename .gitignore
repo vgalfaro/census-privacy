@@ -4,3 +4,4 @@ resources
 risk
 databases
 scr/__pycache__/
+.DS_Store

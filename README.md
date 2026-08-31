@@ -22,6 +22,9 @@ census-privacy/
 │   │                                 # leave-one-out, algoritmo glotón
 │   ├── analisis-geografico.ipynb    # Cálculo de riesgo por comuna y mapas de coropletas
 │   └── utils.py                     # Funciones de riesgo reutilizadas por ambos notebooks
+├── others/
+│   ├── slide-3MThesis.pdf           # Slide ganadora del concurso "Tu Investigación en 3 Minutos"
+│   └── poster-WSMDS.pdf             # Póster presentado en el WSMDS 2026 (PUC Chile)
 ├── .gitignore
 └── README.md
 ```
@@ -56,3 +59,10 @@ Sea $N$ el total de personas y $n$ la cantidad de vectores (combinaciones de cua
 - **Riesgo base / tasa de unicidad**: proporción de personas cuyo vector tiene $f_k = 1$, es decir, son identificables de forma única con esos atributos
 
 Estas funciones están implementadas en [scr/utils.py](scr/utils.py).
+
+## Material de difusión
+
+En [`others/`](others/) se encuentra el material con el que se ha presentado este trabajo:
+
+- [`slide-3MThesis.pdf`](others/slide-3MThesis.pdf): slide ganadora del concurso **"Tu Investigación en 3 Minutos"**.
+- [`poster-WSMDS.pdf`](others/poster-WSMDS.pdf): póster presentado en el **Workshop on Statistical Modeling and Data Science 2026**, organizado por la Facultad de Matemáticas de la Pontificia Universidad Católica de Chile.
